@@ -1,4 +1,4 @@
-Before getting started, please take a look at `DefaultedAttachmentHolderItem` and `DefaultedAttachmentHolderArmorItem`. If either of these two suits your needs, you may use it directly or make a new class that inherits from it, in which case you may skip to Setting Up Attachment Slots.
+Before getting started, please take a look at `DefaultedAttachmentHolderItem` and `DefaultedAttachmentHolderArmorItem`. If either of these two suits your needs, you may use it directly or make a new class that inherits from it, in which case you may skip to [Setting Up Attachment Slots](https://github.com/MarbledHubb-Studios/Attachment-Lib/wiki/Making-an-Attachment-Holder-Item#setting-up-attachment-slots).
 
 ## Implementing Base Functionality
 Implement the interface `AttachmentHolderItem` in your custom item class and add the following code:
