@@ -16,7 +16,7 @@ Any item may be used as an attachment as long as it meets the conditions require
 
 To note:
 - If any changes are made to the attachment item stack, the `AttachmentHolderItem#updateAttachment` method must be called to save the changes.
-- It is not recommended to modify the attachment item stack from `onUnequip`, as if this method is called when unequipping the holder, any changes made to the item stack will not be saved even if calling `AttachmentHolderItem#updateAttachment`, due to the fact that, by this point, the holder item stack has been copied elsewhere and the original, which you have access to, has been removed entirely from the inventory.
+- It is not recommended to modify the attachment item stack from `onUnequip`, as if this method is called when unequipping the holder, any changes made to the item stack will not be saved even if calling `AttachmentHolderItem#updateAttachment`, due to the fact that, by this point, the holder item stack has been copied elsewhere, and the original, which you have access to, has been removed entirely from the inventory.
 
 # Giving an Item an Attachment Renderer
 In order for an attachment to render its own model when its holder is equipped, it needs an `AttachmentRenderer`. For this, you must create a class implementing the `AttachmentRenderer` interface with all the rendering logic for your attachment. Afterward, it must be registered to a specific item by calling `AttachmentRendererRegistry#register` somewhere within your mod's client setup.
